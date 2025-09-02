@@ -142,5 +142,6 @@ async def chatbot_do(payload: ChatbotRequest):
 # -------------------------------
 if __name__ == "__main__":
     import uvicorn
-    port = int(os.getenv("PORT", "8000"))
+    port = int(os.getenv("PORT", "8001"))  # 기본 8001
     uvicorn.run("app_fastapi:app", host="0.0.0.0", port=port, reload=False)
+
